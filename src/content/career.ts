@@ -417,7 +417,11 @@ const ALL_PROJECTS: Project[] = [
     category: "games",
     blurb:
       "A card battler of Philippine folklore on Roblox and phones: claim the board row by row, island after island.",
-    links: [{ label: "Play on Roblox", url: "https://www.roblox.com/games/87067473966880/Isles-of-Dusk" }],
+    links: [
+      { label: "App Store", url: "https://apps.apple.com/us/app/isles-of-dusk/id6826717056" },
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.finishlinelabs.crownfield" },
+      { label: "Play on Roblox", url: "https://www.roblox.com/games/87067473966880/Isles-of-Dusk" },
+    ],
   },
   {
     slug: "garmin-watch-faces",

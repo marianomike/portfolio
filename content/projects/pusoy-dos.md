@@ -8,6 +8,14 @@ The game was built in Unity with Claude Code. The look, the court card paintings
 <video src="/video/pusoy-dos/reel.mp4" poster="/video/pusoy-dos/reel.jpg" controls playsinline preload="none"></video>
 </div>
 
+## Trailers
+
+<div class="clips portrait">
+<video src="/video/pusoy-dos/three-kings.mp4" poster="/video/pusoy-dos/three-kings.jpg" controls playsinline preload="none"></video>
+<video src="/video/pusoy-dos/big-hands.mp4" poster="/video/pusoy-dos/big-hands.jpg" controls playsinline preload="none"></video>
+<video src="/video/pusoy-dos/used-to-play.mp4" poster="/video/pusoy-dos/used-to-play.jpg" controls playsinline preload="none"></video>
+</div>
+
 ## Screens
 
 ![](/work/pusoy-dos/01.jpg)

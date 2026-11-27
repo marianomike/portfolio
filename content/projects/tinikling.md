@@ -8,6 +8,12 @@ The game was built in Unity with Claude Code. The paper collage look, the places
 <video src="/video/tinikling/reel.mp4" poster="/video/tinikling/reel.jpg" controls playsinline preload="none"></video>
 </div>
 
+## Trailers
+
+<div class="clips portrait">
+<video src="/video/tinikling/dance-with-your-fingers.mp4" poster="/video/tinikling/dance-with-your-fingers.jpg" controls playsinline preload="none"></video>
+</div>
+
 ## Screens
 
 ![](/work/tinikling/01.jpg)
