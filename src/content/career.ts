@@ -455,9 +455,10 @@ const ALL_PROJECTS: Project[] = [
     start: "2025-01",
     employer: "finish-line-labs",
     category: "apps",
-    blurb: "Combines photos and videos into one shareable video, with simple layouts and transitions that keep the focus on the content.",
+    blurb: "Turns photos and videos into seamless Instagram carousels and animated video posts, native on iOS and Android.",
     links: [
       { label: "App Store", url: "https://apps.apple.com/us/app/media-stitch/id6751826519" },
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.uiuxartist.mediastitch" },
       { label: "Instagram", url: "https://www.instagram.com/mediastitch/" },
     ],
   },
