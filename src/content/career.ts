@@ -364,6 +364,16 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "on-the-run",
+    title: "On the Run!",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "games",
+    blurb:
+      "A match-3 race: every match moves your runner down the road, and your real steps can earn stamina and power-ups.",
+    links: [{ label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.finishlinelabs.ontherun" }],
+  },
+  {
     slug: "tinikling",
     title: "Tinikling",
     start: "2026-11",
