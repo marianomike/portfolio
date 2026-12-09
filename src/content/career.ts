@@ -367,7 +367,7 @@ const ALL_PROJECTS: Project[] = [
     slug: "media-stitch-web",
     title: "Media Stitch Web",
     start: "2026-12",
-    category: "tools",
+    category: "apps",
     blurb:
       "A free, open source video editor that runs on your own computer: describe a reel or ad, and your AI agent builds it, checks it and exports an MP4.",
     links: [{ label: "GitHub", url: "https://github.com/mikemarianodesign/media-stitch-web" }],
