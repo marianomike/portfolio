@@ -364,6 +364,16 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "amberlight",
+    title: "Amberlight",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "apps",
+    blurb:
+      "A photo editor that puts every camera in one app: film, instant and toy camera looks, one-tap presets and a tilt-shift lens. Android is in closed beta.",
+    links: [{ label: "App Store", url: "https://apps.apple.com/us/app/amberlight-photo-editor/id6845802249" }],
+  },
+  {
     slug: "media-stitch-web",
     title: "Media Stitch Web",
     start: "2026-12",
