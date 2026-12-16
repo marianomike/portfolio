@@ -370,8 +370,11 @@ const ALL_PROJECTS: Project[] = [
     employer: "finish-line-labs",
     category: "apps",
     blurb:
-      "A photo editor that puts every camera in one app: film, instant and toy camera looks, one-tap presets and a tilt-shift lens. Android is in closed beta.",
-    links: [{ label: "App Store", url: "https://apps.apple.com/us/app/amberlight-photo-editor/id6845802249" }],
+      "A photo editor that puts every camera in one app: film, instant and toy camera looks, one-tap presets and a tilt-shift lens, native on iOS and Android.",
+    links: [
+      { label: "App Store", url: "https://apps.apple.com/us/app/amberlight-photo-editor/id6845802249" },
+      { label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.finishlinelabs.amberlight" },
+    ],
   },
   {
     slug: "media-stitch-web",

@@ -1,6 +1,6 @@
 Amberlight is a photo editor that puts every camera in one app. Open any photo in your library and turn it into a film print, an instant photo or a toy camera shot, then make the world look miniature with a tilt-shift lens. It's built for beginners: tap Auto for good light, pick a preset and dial its strength, and the pro controls are there when you want them, grouped into Light, Color and Detail. Your originals are never touched, and every edit can be changed later.
 
-The look is a physical one, inspired by Dieter Rams: cream and charcoal panels, rubber keys and slot faders, with one light source across the whole interface. The film looks run on the app's own color engine, and the Android version is a native port held to the iPhone's output pixel for pixel. It's free to try, with a one-time Pro unlock and no subscription, ads or account. Amberlight is on the App Store, and the Android version is in closed beta on Google Play.
+The look is a physical one, inspired by Dieter Rams: cream and charcoal panels, rubber keys and slot faders, with one light source across the whole interface. The film looks run on the app's own color engine, and the Android version is a native port held to the iPhone's output pixel for pixel. It's free to try, with a one-time Pro unlock and no subscription, ads or account. Amberlight is on the App Store and Google Play.
 
 ## App preview
 
