@@ -364,6 +364,16 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "gear-collage",
+    title: "Gear Collage",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "web",
+    blurb:
+      "Type the names of your running gear and get one clean collage to share: it finds each product photo and cuts it out for you, free in the browser.",
+    links: [{ label: "Website", url: "https://gearcollage.com" }],
+  },
+  {
     slug: "amberlight",
     title: "Amberlight",
     start: "2026-12",
