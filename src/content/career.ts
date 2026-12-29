@@ -364,6 +364,16 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "routemaker",
+    title: "RouteMaker",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "web",
+    blurb:
+      "Makes running routes from any address, with the distance and climb you want and few stoplights or busy roads. Free in the browser.",
+    links: [{ label: "Website", url: "https://routemaker.dev" }],
+  },
+  {
     slug: "gear-collage",
     title: "Gear Collage",
     start: "2026-12",
