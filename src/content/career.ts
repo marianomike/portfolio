@@ -783,7 +783,8 @@ export const CHAPTERS: Chapter[] = [
   { id: "roblox-chapter", start: "2020", employers: ["roblox"] },
   { id: "2018", start: "2018", end: "2020", employers: ["captain", "zynga-2018"] },
   { id: "2013", start: "2013", end: "2018", employers: ["disney"] },
-  { id: "2009", start: "2009", end: "2013", employers: ["samsung", "zynga"] },
+  { id: "2012", start: "2012", end: "2013", employers: ["samsung"] },
+  { id: "2009", start: "2009", end: "2012", employers: ["zynga"] },
   {
     id: "2000",
     start: "2000",
