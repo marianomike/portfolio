@@ -364,6 +364,16 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "run-replay",
+    title: "Run Replay",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "web",
+    blurb:
+      "Turns a Garmin or Strava run file into a short video, in twelve styles from a pop-up paper city to a spinning record. Free in the browser.",
+    links: [{ label: "Website", url: "https://runreplay.dev" }],
+  },
+  {
     slug: "routemaker",
     title: "RouteMaker",
     start: "2026-12",
