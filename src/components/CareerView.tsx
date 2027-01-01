@@ -92,7 +92,8 @@ function matches(project: Project, filter: Filter) {
 
 function ChapterSection({ chapter, filter, covers }: { chapter: ChapterGroup; filter: Filter; covers: Record<string, Cover> }) {
   const shown = chapter.projects.filter((p) => matches(p, filter));
-  const label = `${chapter.start} – ${chapter.end ?? "Present"}`;
+  const until = chapter.end === chapter.start ? undefined : `– ${chapter.end ?? "Present"}`;
+  const label = until ? `${chapter.start} ${until}` : chapter.start;
   return (
     <li
       id={chapter.id}
@@ -102,10 +103,10 @@ function ChapterSection({ chapter, filter, covers }: { chapter: ChapterGroup; fi
       data-quiet={(filter !== "all" && shown.length === 0) || undefined}
     >
       <h2 className="range">
-        {chapter.start} <span>– {chapter.end ?? "Present"}</span>
+        {chapter.start} {until && <span>{until}</span>}
       </h2>
       <div className="chapter-body">
-        <ul className="jobs">
+        {chapter.jobs.length > 0 && <ul className="jobs">
           {chapter.jobs.map((j) => (
             // Each employer keeps its id, so old /#zynga and /#disney links land here.
             <li key={j.employer.id} id={j.employer.id}>
@@ -114,7 +115,7 @@ function ChapterSection({ chapter, filter, covers }: { chapter: ChapterGroup; fi
               <span className="dates">{yearRange(j.start, j.end)}</span>
             </li>
           ))}
-        </ul>
+        </ul>}
         {shown.length > 0 && (
           <div className="cards">
             {shown.map((p) => (

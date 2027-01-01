@@ -789,10 +789,17 @@ const ALL_PROJECTS: Project[] = [
 export const PROJECTS = ALL_PROJECTS.filter((p) => !p.hidden);
 
 /** The timeline's chapters, newest first. A project belongs to its employer's chapter. */
-export type Chapter = { id: string; start: string; end?: string; employers: string[] };
+export type Chapter = {
+  id: string;
+  start: string;
+  end?: string;
+  employers: string[];
+  /** One section per project year, so new work doesn't sit under the year the job began. */
+  byYear?: boolean;
+};
 
 export const CHAPTERS: Chapter[] = [
-  { id: "finish-line-labs-chapter", start: "2025", employers: ["finish-line-labs"] },
+  { id: "finish-line-labs-chapter", start: "2025", employers: ["finish-line-labs"], byYear: true },
   { id: "roblox-chapter", start: "2020", employers: ["roblox"] },
   { id: "2019", start: "2019", end: "2020", employers: ["captain"] },
   { id: "2018", start: "2018", end: "2019", employers: ["zynga-2018"] },

@@ -41,18 +41,29 @@ function job(employer: Employer): Job {
 }
 
 export function buildTimeline(): ChapterGroup[] {
-  return CHAPTERS.map((chapter) => {
+  return CHAPTERS.flatMap((chapter) => {
     const employers = EMPLOYERS.filter((e) => chapter.employers.includes(e.id));
     // Side projects have no employer and join the chapter their date falls in.
     const inChapter = (p: Project) =>
       p.employer
         ? chapter.employers.includes(p.employer)
         : year(p.start) >= Number(chapter.start) && (!chapter.end || year(p.start) < Number(chapter.end));
-    return {
+    const group: ChapterGroup = {
       ...chapter,
       jobs: employers.map(job).sort((a, b) => b.start.localeCompare(a.start)),
       projects: PROJECTS.filter(inChapter).sort((a, b) => b.start.localeCompare(a.start)),
     };
+    if (!chapter.byYear) return [group];
+    // The newest year carries the chapter's id and the job line; older years are just their projects.
+    const years = [...new Set(group.projects.map((p) => year(p.start)))];
+    return years.map((y, i) => ({
+      ...group,
+      id: i === 0 ? chapter.id : `${chapter.id}-${y}`,
+      start: `${y}`,
+      end: `${y}`,
+      jobs: i === 0 ? group.jobs : [],
+      projects: group.projects.filter((p) => year(p.start) === y),
+    }));
   });
 }
 
