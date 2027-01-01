@@ -364,6 +364,19 @@ export const EDUCATION = [
 // provisional until the Wayback pages are read.
 const ALL_PROJECTS: Project[] = [
   {
+    slug: "roblox-ui-editor",
+    title: "Roblox UI Editor",
+    start: "2026-12",
+    employer: "finish-line-labs",
+    category: "tools",
+    blurb:
+      "A free, open source design tool for Roblox UI: draw screens by hand or with an AI agent, test them on every device, and send them to Studio.",
+    links: [
+      { label: "GitHub", url: "https://github.com/mikemarianodesign/roblox-ui-editor" },
+      { label: "Play the demo game", url: "https://www.roblox.com/games/108119582657052/UI-Editor-Demo" },
+    ],
+  },
+  {
     slug: "run-replay",
     title: "Run Replay",
     start: "2026-12",
