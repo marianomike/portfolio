@@ -18,6 +18,14 @@ Station is a small sci-fi game I made to try the editor on something real. Its l
 <video src="/video/roblox-ui-editor/station.mp4" poster="/video/roblox-ui-editor/station.jpg" controls playsinline preload="none"></video>
 </div>
 
+## Edit from your phone
+
+The editor also works on a phone, connected privately to the computer it runs on. Rename a layer, change a color or play the screen from anywhere.
+
+<div class="clips">
+<video src="/video/roblox-ui-editor/phone.mp4" poster="/video/roblox-ui-editor/phone.jpg" controls playsinline preload="none"></video>
+</div>
+
 ## Screens
 
 ![](/work/roblox-ui-editor/01.jpg)
