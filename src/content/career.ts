@@ -528,7 +528,7 @@ const ALL_PROJECTS: Project[] = [
   {
     slug: "media-stitch",
     title: "Media Stitch",
-    start: "2025-01",
+    start: "2026-01",
     employer: "finish-line-labs",
     category: "apps",
     blurb: "Turns photos and videos into seamless Instagram carousels and animated video posts, native on iOS and Android.",
