@@ -541,7 +541,7 @@ const ALL_PROJECTS: Project[] = [
   {
     slug: "run-story",
     title: "Run Story",
-    start: "2023-01",
+    start: "2024-11",
     employer: "finish-line-labs",
     category: "apps",
     blurb:
