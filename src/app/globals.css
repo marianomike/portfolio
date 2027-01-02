@@ -756,7 +756,7 @@ button {
 
   .cards {
     grid-template-columns: 1fr 1fr;
-    gap: 12px;
+    gap: 32px 12px;
   }
 
   .site-links {
@@ -765,8 +765,14 @@ button {
 }
 
 @media (max-width: 420px) {
+  /* Far more space between projects than between a picture and its own text. */
   .cards {
     grid-template-columns: 1fr;
+    row-gap: 48px;
+  }
+
+  .card-text {
+    padding-top: 10px;
   }
 }
 
